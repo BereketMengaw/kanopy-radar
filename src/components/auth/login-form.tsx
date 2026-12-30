@@ -21,13 +21,15 @@ export function LoginForm() {
       )}
       <div>
         <label htmlFor={`${id}-email`} className="mb-1.5 block font-medium">
-          Email
+          Email or username
         </label>
         <input
           id={`${id}-email`}
           name="email"
-          type="email"
+          type="text"
           autoComplete="username"
+          autoCapitalize="none"
+          spellCheck={false}
           required
           value={email}
           onChange={(event) => setEmail(event.target.value)}
