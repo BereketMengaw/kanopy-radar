@@ -1,0 +1,34 @@
+/*
+ * Kanopy colour palette: the ONLY file that holds colour values.
+ * To rebrand, change the hex values here. Components use the names
+ * (bg-accent, text-muted, border-line), never a hex value or a
+ * default Tailwind colour such as bg-green-700.
+ */
+@theme {
+  --color-*: initial;
+
+  --color-canvas: #f8faf9;       /* page background */
+  --color-surface: #ffffff;      /* cards, tables, inputs */
+  --color-line: #e2e8e5;         /* borders, dividers */
+
+  --color-ink: #14211c;          /* main text */
+  --color-muted: #5b6b64;        /* secondary text */
+
+  --color-accent: #0f6b4f;       /* buttons, links, chart bars */
+  --color-accent-strong: #0b523d; /* hover and pressed */
+  --color-accent-soft: #e6f2ed;  /* selected row, active chip */
+  --color-on-accent: #ffffff;    /* text on accent */
+
+  --color-brand: #0a2e23;        /* dark brand panels (login, overview banner) */
+  --color-brand-raised: #124536; /* shapes and cards on brand */
+  --color-brand-line: #2b6250;   /* lines on brand */
+  --color-on-brand: #ffffff;     /* main text on brand */
+  --color-on-brand-muted: #b7d3c8; /* secondary text on brand */
+  --color-highlight: #a3e635;    /* logo and artwork spark, on brand only */
+
+  --color-soon: #92400e;         /* ending soon text */
+  --color-soon-soft: #fef3c7;    /* ending soon background */
+
+  --color-danger: #b42318;       /* errors */
+  --color-danger-soft: #fef3f2;
+}

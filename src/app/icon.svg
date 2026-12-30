@@ -1,0 +1,11 @@
+<!-- A favicon cannot read the page's CSS, so its colours are literal copies of
+     brand, on-brand and highlight in theme.css. The shape matches components/brand/logo.tsx. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#0a2e23"/>
+  <g transform="translate(4 2.5)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round">
+    <path d="M2 16A10 10 0 0 1 16.7 7.2"/>
+    <path d="M7.6 16.2a3 3 0 0 1 .5-5.9 4.2 4.2 0 0 1 7.8 0 3 3 0 0 1 .5 5.9z" fill="#ffffff" stroke="none"/>
+    <path d="M12 16v6"/>
+  </g>
+  <circle cx="24.2" cy="13.1" r="2.8" fill="#a3e635"/>
+</svg>

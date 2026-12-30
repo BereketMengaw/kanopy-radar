@@ -1,0 +1,15 @@
+# Settings for the kanopy-radar project. Apply with:
+#   supabase config push --project-ref <ref>
+project_id = "kanopy-radar"
+
+[auth]
+site_url = "http://localhost:3100"
+# Internal tool: accounts are created by an admin only.
+enable_signup = false
+enable_anonymous_sign_ins = false
+minimum_password_length = 12
+
+[auth.email]
+# Must stay true: this also controls email and password sign-in.
+enable_signup = true
+enable_confirmations = true
